@@ -1,4 +1,7 @@
 package com.javiersillo.bookcatalogapi.model;
 
-public class BookStatus {
+public enum BookStatus {
+    AVAILABLE,
+    OUT_OF_STOCK,
+    DISCONTINUED
 }
