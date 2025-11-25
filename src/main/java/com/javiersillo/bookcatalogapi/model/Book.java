@@ -34,7 +34,7 @@ public class Book {
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private BookStatus category;
+    private BookStatus status;
 
     @Column(nullable = false, updatable = false)
     private LocalDateTime createdAt;
